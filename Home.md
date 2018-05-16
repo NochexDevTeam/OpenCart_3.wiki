@@ -2,13 +2,13 @@
 ### Installation Instructions
 ###### IMPORTANT - Customers are always recommended to back up their code before making any significant changes, such as the ones detailed in this document.
 
-1. First you must have OpenCart installed and setup on your website, as well as downloaded the latest version from our GitHub here.
-2. Extract the Nochex extension files from the Zipped folder and go to your webserver, and where your website files are contained replace the existing files.
+1. First you must have OpenCart installed and setup on your website, as well as downloaded our latest module release.
+2. Extract the Nochex extension files from the Zipped folder and go to your webserver, where your website files are contained and replace the existing files with the New Nochex files.
 3. Login to your OpenCart admin section
-4. Next go to Extensions > Extensions
+4. Go to Extensions > Extensions
 5. Next Choose the extension type: Payments, and then look for Nochex then press the install button. 
-6. Once installed, click the edit button    to show the settings for the Nochex extension
-7. Next fill in the details as shown on the right.
+6. Once installed, click the edit button to show the settings for the Nochex extension
+7. Next fill in all of the relevant details;
 
 * (Required) Nochex Email Address – This is your registered Nochex Email Address or additional merchant id
 * Nochex Callback – This works similarly to the existing APC functionality. To use this you will need to contact your Account Manager.
@@ -23,5 +23,5 @@ Note: Make sure to disable it when you are ready to make live payments!
 * (Required) Status – Make sure Enabled is selected in order to show the Nochex extension on your checkout page.
 * Sort Order – Order of which the Nochex module is shown in the list of payment extensions on the payment page e.g. (0 – first, 1 – Second, etc;)
 
-8. Once all fields have been filled in, Press the blue save button at the top or bottom of the page.
-9. Finally go through your checkout process to make sure your extension has been setup correctly.
+8. Once complete, Press the save button at the top or bottom of your Nochex settings page.
+9. Finally go through your checkout process to make sure your extension and settings have been setup correctly.
