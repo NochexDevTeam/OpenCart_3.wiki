@@ -1,4 +1,4 @@
-## Your step by step guide to integrating Nochex with your WooCommerce Store
+## Your step by step guide to integrating Nochex with your Open Cart Store
 ### Installation Instructions
 ###### IMPORTANT - Customers are always recommended to back up their code before making any significant changes, such as the ones detailed in this document.
 
